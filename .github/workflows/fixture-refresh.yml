@@ -50,7 +50,7 @@ jobs:
 
       - name: Open PR on drift
         if: steps.drift.outputs.changed == 'true'
-        uses: peter-evans/create-pull-request@v6
+        uses: peter-evans/create-pull-request@v8
         with:
           branch: chore/fixture-refresh-${{ steps.date.outputs.today }}
           commit-message: 'chore(fixtures): refresh settimanale'
